@@ -1,0 +1,8 @@
+[build]
+  base = "frontend"
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  # Render backend URL
+  VITE_SOCKET_URL = "https://vyorius-gt3v.onrender.com"
